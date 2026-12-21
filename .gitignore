@@ -1,0 +1,18 @@
+# Build outputs
+*.o
+*.obj
+*.out
+*.exe
+*.a
+*.so
+*.elf
+*.bin
+*.hex
+*.map
+a.out
+build/
+
+# Editor and OS files
+.vscode/
+*.swp
+.DS_Store
